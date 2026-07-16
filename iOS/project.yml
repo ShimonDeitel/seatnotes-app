@@ -32,7 +32,8 @@ targets:
     platform: iOS
     sources: [seatnotesTests]
     dependencies:
-      - target: seatnotes    settings:
+      - target: seatnotes
+    settings:
       base:
         GENERATE_INFOPLIST_FILE: "YES"
 
@@ -41,7 +42,8 @@ targets:
     platform: iOS
     sources: [seatnotesUITests]
     dependencies:
-      - target: seatnotes    settings:
+      - target: seatnotes
+    settings:
       base:
         GENERATE_INFOPLIST_FILE: "YES"
 
